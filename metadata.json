@@ -1,0 +1,6 @@
+{
+  "name": "F2F – Fitless 2 Fitness",
+  "description": "Premium strength, cardio, and group-fitness gym in Dayalbagh, Agra. Newly renovated floor, modern machines, Zumba, yoga, core classes, and supportive trainers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
