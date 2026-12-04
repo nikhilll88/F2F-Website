@@ -32,7 +32,7 @@ export function ClassesSection({ onOpenTimetable }: ClassesSectionProps) {
             className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-center leading-snug"
           >
             <Calendar className="h-4 w-4 text-[#C8A45C] shrink-0" aria-hidden="true" />
-            <span>View Zumba, Yoga, Core, Cardio &amp; Strength Schedules</span>
+            <span>View Class Schedules</span>
           </Button>
         </div>
       </div>

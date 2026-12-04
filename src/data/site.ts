@@ -76,7 +76,7 @@ export const SITE_CONFIG = {
   trustStrip: [
     {
       label: 'Google Rating',
-      value: '4.9 Google Rating',
+      value: '4.9 ⭐ Google Rating',
       note: 'Verified member reviews in Dayalbagh, Agra',
     },
     {
