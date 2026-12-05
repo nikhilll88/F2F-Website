@@ -40,7 +40,7 @@ export function ContactLocationSection() {
               src={SITE_CONFIG.contact.googleMapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="h-full min-h-[260px] w-full border-0 grayscale contrast-110 opacity-90"
+              className="h-full min-h-[260px] w-full border-0"
             />
           </div>
 

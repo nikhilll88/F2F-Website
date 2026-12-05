@@ -68,7 +68,7 @@ export const SITE_CONFIG = {
 
   announcement: {
     enabled: true,
-    text: '[Placeholder Offer] Complimentary 1-Day Trial Pass + Zero Joining Fee on Annual Plans this week',
+    text: 'Complimentary 1-Day Trial Pass + Zero Joining Fee on Annual Plans this week',
     ctaLabel: 'Claim Free Trial',
     countdownHoursFromNow: 72,
   },
